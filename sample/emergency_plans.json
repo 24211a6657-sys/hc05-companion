@@ -1,0 +1,134 @@
+{
+ "bleeding in pregnancy": {
+  "title": "Bleeding in pregnancy",
+  "source": "NHSRC: Emergency Care for Frontline Workers (Obstetric and Neonatal)",
+  "url": "https://nhsrcindia.org/sites/default/files/2022-11/Emergency%20Care%20for%20FLW%20-%20Obstetric%20and%20Neonatal%20Emergencies.pdf",
+  "steps": [
+   "Call the ambulance (102 or the state ambulance service)",
+   "Inform the CHO and Medical Officer",
+   "Check airway, breathing and circulation until help arrives",
+   "Keep her warm and calm; stay with her",
+   "Refer to the nearest facility with a gynaecologist"
+  ],
+  "avoid": [
+   "Do not delay referral to search for more information",
+   "Do not give medicines without a doctor's advice",
+   "Do not do a vaginal examination (NHM Meghalaya ANC guideline)"
+  ]
+ },
+ "heavy bleeding after delivery": {
+  "title": "Heavy bleeding after delivery",
+  "source": "NHSRC: Emergency Care for Frontline Workers (Obstetric and Neonatal)",
+  "url": "https://nhsrcindia.org/sites/default/files/2022-11/Emergency%20Care%20for%20FLW%20-%20Obstetric%20and%20Neonatal%20Emergencies.pdf",
+  "steps": [
+   "Call the ambulance (102 or the state ambulance service)",
+   "Inform the CHO and Medical Officer",
+   "Rub the uterus gently from outside (uterine massage) until the bleeding is visibly less",
+   "Help her empty her bladder; if she cannot, trickle warm water over her abdomen",
+   "Cover her with a blanket to keep her warm",
+   "Lay her flat and raise her legs",
+   "Keep her calm and supported",
+   "Refer to a facility immediately"
+  ],
+  "avoid": [
+   "Do not delay referral to search for more information",
+   "Do not give medicines without a doctor's advice"
+  ]
+ },
+ "fits, severe headache or blurred vision in pregnancy": {
+  "title": "Possible eclampsia (fits, headache, blurred vision)",
+  "source": "NHSRC: Emergency Care for Frontline Workers (Obstetric and Neonatal)",
+  "url": "https://nhsrcindia.org/sites/default/files/2022-11/Emergency%20Care%20for%20FLW%20-%20Obstetric%20and%20Neonatal%20Emergencies.pdf",
+  "steps": [
+   "Call the ambulance (102 or the state ambulance service)",
+   "Inform the CHO and Medical Officer",
+   "Check airway, breathing and circulation until help arrives",
+   "Stay with her and keep her calm",
+   "Refer urgently to the CHC or FRU"
+  ],
+  "avoid": [
+   "Do not try to hold her mouth open",
+   "Do not hold her down or restrain her arms and legs",
+   "Do not give water or food until she is fully alert",
+   "Do not give medicines without a doctor's advice"
+  ]
+ },
+ "reduced baby movement in pregnancy": {
+  "title": "Reduced baby movement in pregnancy",
+  "source": "NHM: Guide Book for Mother and Child Protection (MCP) Card",
+  "url": "https://nhm.gov.in/New_Updates_2018/NHM_Components/Immunization/Guildelines_for_immunization/MCP_Guide_Book.pdf",
+  "steps": [
+   "Call the ambulance (102 or the state ambulance service)",
+   "Inform the CHO and Medical Officer",
+   "Check for other danger signs: bleeding, fits, headache, blurred vision",
+   "Take her to the FRU or hospital immediately",
+   "Carry her MCP card"
+  ],
+  "avoid": [
+   "Do not delay referral to search for more information",
+   "Do not give medicines without a doctor's advice"
+  ]
+ },
+ "water leaking in pregnancy": {
+  "title": "Water leaking before labour",
+  "source": "NHM: Guide Book for Mother and Child Protection (MCP) Card",
+  "url": "https://nhm.gov.in/New_Updates_2018/NHM_Components/Immunization/Guildelines_for_immunization/MCP_Guide_Book.pdf",
+  "steps": [
+   "Call the ambulance (102 or the state ambulance service)",
+   "Inform the CHO and Medical Officer",
+   "Take her to the FRU or hospital immediately",
+   "Carry her MCP card"
+  ],
+  "avoid": [
+   "Do not delay referral to search for more information",
+   "Do not give medicines without a doctor's advice"
+  ]
+ },
+ "fever in pregnancy": {
+  "title": "High fever in pregnancy",
+  "source": "NHM: Guide Book for Mother and Child Protection (MCP) Card",
+  "url": "https://nhm.gov.in/New_Updates_2018/NHM_Components/Immunization/Guildelines_for_immunization/MCP_Guide_Book.pdf",
+  "steps": [
+   "Call the ambulance (102 or the state ambulance service)",
+   "Inform the CHO and Medical Officer",
+   "Take her to the FRU or hospital immediately",
+   "Carry her MCP card"
+  ],
+  "avoid": [
+   "Do not delay referral to search for more information",
+   "Do not give medicines without a doctor's advice"
+  ]
+ },
+ "newborn convulsions": {
+  "title": "Newborn convulsions",
+  "source": "NHSRC: Emergency Care for Frontline Workers (Obstetric and Neonatal)",
+  "url": "https://nhsrcindia.org/sites/default/files/2022-11/Emergency%20Care%20for%20FLW%20-%20Obstetric%20and%20Neonatal%20Emergencies.pdf",
+  "steps": [
+   "Call the ambulance (102 or the state ambulance service)",
+   "Check airway and breathing; clear secretions from the mouth",
+   "Keep the baby warm, including during transfer",
+   "Continue breastfeeding if the baby is able to suck",
+   "Refer to a facility that can treat the baby"
+  ],
+  "avoid": [
+   "Do not delay referral to search for more information",
+   "Do not give medicines without a doctor's advice"
+  ]
+ },
+ "newborn danger signs": {
+  "title": "Newborn danger signs",
+  "source": "NHSRC: Emergency Care for Frontline Workers (Obstetric and Neonatal)",
+  "url": "https://nhsrcindia.org/sites/default/files/2022-11/Emergency%20Care%20for%20FLW%20-%20Obstetric%20and%20Neonatal%20Emergencies.pdf",
+  "steps": [
+   "Call the ambulance (102 or the state ambulance service)",
+   "Check airway and breathing; clear secretions from the mouth",
+   "Keep the baby warm, including during transfer",
+   "Continue breastfeeding if the baby is able to suck",
+   "Refer to a facility that can treat the baby. Suspect infection (sepsis) in a very sick newborn"
+  ],
+  "avoid": [
+   "Do not delay referral to search for more information",
+   "Do not give medicines without a doctor's advice"
+  ]
+ }
+}

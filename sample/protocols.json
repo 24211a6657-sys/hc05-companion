@@ -1,0 +1,132 @@
+[
+ {
+  "id": "WHO-ORS",
+  "title": "ORS and extra fluid for diarrhoea (home care)",
+  "text": "ORS diarrhoea loose stool dast extra fluid child",
+  "steps": [
+   "Show the caregiver how to prepare ORS as written on the packet",
+   "Under 2 years: give 50-100 ml after each loose stool",
+   "2 years or older: give 100-200 ml after each loose stool",
+   "Give frequent small sips from a cup",
+   "If the child vomits, wait 10 minutes, then continue more slowly"
+  ],
+  "watch": [
+   "Not able to drink or breastfeed, or drinking poorly",
+   "Becomes sicker or develops fever",
+   "Blood in the stool"
+  ],
+  "source": "WHO IMCI: Treat the child",
+  "url": "https://applications.emro.who.int/dsaf/libcat/EMRDOC_118_EN.pdf"
+ },
+ {
+  "id": "IMM-SCHEDULE",
+  "title": "Child immunisation schedule",
+  "text": "immunisation immunization vaccine vaccination teeka tika schedule due BCG measles MR pentavalent polio OPV rota missed",
+  "info": [
+   "Birth: BCG, Hepatitis B (within 24 hours), OPV-0",
+   "1.5 months: Penta-1, OPV-1, IPV-1, Rota-1, PCV-1",
+   "2.5 months: Penta-2, OPV-2, Rota-2",
+   "3.5 months: Penta-3, OPV-3, IPV-2, Rota-3, PCV-2",
+   "9 months: MR-1, JE-1, PCV booster, Vitamin A-1",
+   "16-24 months: MR-2, JE-2, DPT booster-1, OPV booster, Vitamin A-2",
+   "5-6 years: DPT booster-2",
+   "10 and 16 years: Td",
+   "JE, PCV and Rota are given only in some states or districts"
+  ],
+  "steps": [
+   "Bring a child with a missed vaccine as soon as possible, not at the next scheduled date",
+   "Record the missed dose, the reason and the next session date",
+   "Find out why it was missed and address it",
+   "Ask families to bring the MCP card to every session"
+  ],
+  "source": "NHM: Guide Book for Mother and Child Protection (MCP) Card",
+  "url": "https://nhm.gov.in/New_Updates_2018/NHM_Components/Immunization/Guildelines_for_immunization/MCP_Guide_Book.pdf"
+ },
+ {
+  "id": "ANC-SCHEDULE",
+  "title": "Antenatal check-ups (ANC)",
+  "text": "antenatal ANC checkup check-up visit pregnancy pregnant registration Td TT tetanus schedule",
+  "info": [
+   "At least 4 check-ups; register the pregnancy within 12 weeks",
+   "Suggested timing: about 12, 26, 32 and 36 weeks",
+   "A 5th visit with a doctor under PMSMA, held on the 9th of every month",
+   "Every visit: weight, blood pressure, belly examination, pallor, breathing rate",
+   "Haemoglobin test at the first visit and again around 26 weeks",
+   "Td replaces TT in pregnancy; the ANM gives Td-1 and Td-2 as per schedule"
+  ],
+  "steps": [
+   "Register the pregnancy early",
+   "Check blood pressure, weight and pallor at every visit",
+   "Record Td dates on the MCP card",
+   "Counsel on birth preparedness, diet and rest, breastfeeding and contraception"
+  ],
+  "watch": [
+   "Bleeding, or heavy bleeding during or after delivery",
+   "Headache, blurred vision, fits or swelling all over the body",
+   "High fever, or severe anaemia",
+   "Reduced baby movement, or water bag bursting",
+   "Labour pain before 37 weeks or lasting over 12 hours"
+  ],
+  "source": "NHM: Guide Book for Mother and Child Protection (MCP) Card; NHM Meghalaya: Guidelines for Antenatal Care and Skilled Attendance at Birth",
+  "url": "https://nhm.gov.in/New_Updates_2018/NHM_Components/Immunization/Guildelines_for_immunization/MCP_Guide_Book.pdf"
+ },
+ {
+  "id": "PREG-DANGER",
+  "title": "Danger signs in pregnancy",
+  "text": "danger signs pregnancy pregnant warning emergency refer",
+  "info": [
+   "Bleeding during pregnancy, or heavy bleeding during or after delivery",
+   "Severe anaemia",
+   "High fever during pregnancy or within one month of delivery",
+   "Headache, blurred vision, fits or swelling all over the body",
+   "Labour pain before term, or lasting more than 12 hours",
+   "Reduced baby movement",
+   "Water bag bursting without labour pain"
+  ],
+  "steps": [
+   "Call the ambulance (102 or the state ambulance service)",
+   "Take her to the FRU or hospital immediately"
+  ],
+  "source": "NHM: Guide Book for Mother and Child Protection (MCP) Card",
+  "url": "https://nhm.gov.in/New_Updates_2018/NHM_Components/Immunization/Guildelines_for_immunization/MCP_Guide_Book.pdf"
+ },
+ {
+  "id": "BP-PREG",
+  "title": "High blood pressure in pregnancy",
+  "text": "blood pressure BP hypertension pregnancy pregnant eclampsia pre-eclampsia",
+  "steps": [
+   "BP above 140/90: recheck after one hour",
+   "If still high, test urine for albumin",
+   "High BP with protein in urine (pre-eclampsia): refer to the Medical Officer",
+   "Diastolic BP above 110: refer immediately to the CHC or FRU"
+  ],
+  "watch": [
+   "Severe headache with blurred vision",
+   "Fits or loss of consciousness"
+  ],
+  "source": "NHM Meghalaya: Guidelines for Antenatal Care and Skilled Attendance at Birth (check BP values against the official corpus)",
+  "url": "https://nhmmeghalaya.nic.in/guidelines/gfac.pdf"
+ },
+ {
+  "id": "NB-DANGER",
+  "title": "Danger signs in a newborn",
+  "text": "newborn navjat danger signs warning",
+  "info": [
+   "Too hot or too cold",
+   "Drowsy, lethargic or unconscious",
+   "Unable to feed, or vomiting everything",
+   "Convulsions",
+   "Grunting and severe chest in-drawing",
+   "Fast breathing",
+   "Jaundice"
+  ],
+  "steps": [
+   "Call the ambulance (102 or the state ambulance service)",
+   "Keep the baby warm, including during transfer",
+   "Continue breastfeeding if the baby is able to suck",
+   "Refer to a facility that can treat the baby"
+  ],
+  "source": "NHSRC: Emergency Care for Frontline Workers (Obstetric and Neonatal)",
+  "url": "https://nhsrcindia.org/sites/default/files/2022-11/Emergency%20Care%20for%20FLW%20-%20Obstetric%20and%20Neonatal%20Emergencies.pdf"
+ }
+]
